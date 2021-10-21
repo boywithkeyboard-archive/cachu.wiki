@@ -1,3 +1,1 @@
-# Configuration
-
-### Max Age
+## Max Age
