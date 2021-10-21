@@ -1,0 +1,11 @@
+# Welcome
+
+Thank you for choosing cachu. Here you'll find everything you need to get started. **We wish you a great time with cachu!** 🤗
+
+### Overview
+
+- [**Configuration**](configuration)
+  - [Max Age](configuration#maxAge)
+- [**Features**](features)
+  - [Set Item](features#setItem)
+
