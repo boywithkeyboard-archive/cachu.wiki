@@ -1,4 +1,4 @@
-## Set Item
+### Set Item
 
 Add a new item to the cache.
 
@@ -6,7 +6,7 @@ Add a new item to the cache.
 await setItem(key, value, maxAge)
 ```
 
-## Get Item
+### Get Item
 
 Get the value of an existing item in the cache.
 
@@ -14,7 +14,7 @@ Get the value of an existing item in the cache.
 await getItem(key)
 ```
 
-## Update Item
+### Update Item
 
 Change the value of an existing item in the cache.
 
@@ -22,7 +22,7 @@ Change the value of an existing item in the cache.
 await updateItem(key, value)
 ```
 
-## View Item
+### View Item
 
 Get the value of an existing item in the cache without removing any overaged items.
 
@@ -30,7 +30,7 @@ Get the value of an existing item in the cache without removing any overaged ite
 await viewItem(key)
 ```
 
-## Delete Item
+### Delete Item
 
 Remove an existing item from the cache.
 
@@ -38,7 +38,7 @@ Remove an existing item from the cache.
 await deleteItem(key)
 ```
 
-## Has Item
+### Has Item
 
 Check if a specific item exists in the cache.
 
@@ -46,7 +46,7 @@ Check if a specific item exists in the cache.
 await viewItem(key)
 ```
 
-## Prune
+### Prune
 
 Remove all overaged items manually from the cache.
 
@@ -54,7 +54,7 @@ Remove all overaged items manually from the cache.
 await prune()
 ```
 
-## Purge
+### Purge
 
 Reset the cache.
 
@@ -62,7 +62,7 @@ Reset the cache.
 await purge()
 ```
 
-## Get Items
+### Get Items
 
 Get an array of all items from the cache.
 
@@ -70,7 +70,7 @@ Get an array of all items from the cache.
 await getItems()
 ```
 
-## Get Amount of Items
+### Get Amount of Items
 
 Get the size of the cache.
 
@@ -78,7 +78,7 @@ Get the size of the cache.
 await getAmountOfItems()
 ```
 
-## Get Items by Condition
+### Get Items by Condition
 
 Get an array of items by a condition.
 
@@ -91,7 +91,7 @@ await getItemsByCondition(async i => {
 })
 ```
 
-## Purge Items by Condition
+### Purge Items by Condition
 
 Remove all items from the cache that match a certain condition.
 
@@ -104,7 +104,7 @@ await purgeItemsByCondition(async i => {
 })
 ```
 
-## Get Values of Items
+### Get Values of Items
 
 Get an array of all item values from the cache.
 
@@ -112,7 +112,7 @@ Get an array of all item values from the cache.
 await getValuesOfItems()
 ```
 
-## Get Keys of Items
+### Get Keys of Items
 
 Get an array of all item keys from the cache.
 
