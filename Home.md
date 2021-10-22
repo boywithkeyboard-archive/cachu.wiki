@@ -6,6 +6,11 @@ Thank you for choosing cachu. Here you'll find everything you need to get starte
 
 - [**Configuration**](configuration)
   - [Max Age](configuration#max-age)
+  - [Max Amount](configuration#max-amount)
 - [**Features**](features)
+  - [Set Item](features#set-item)
+  - [Set Item](features#set-item)
+  - [Set Item](features#set-item)
+  - [Set Item](features#set-item)
   - [Set Item](features#set-item)
 
