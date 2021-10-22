@@ -43,7 +43,7 @@ await deleteItem(key)
 Check if a specific item exists in the cache.
 
 ```js
-await viewItem(key)
+await hasItem(key)
 ```
 
 ### Prune
