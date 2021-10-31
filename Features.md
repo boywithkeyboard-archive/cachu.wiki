@@ -1,52 +1,52 @@
-### Set Item
+## Set
 
 Add a new item to the cache.
 
 ```js
-await setItem(key, value, maxAge)
+await set(key, value)
 ```
 
-### Get Item
+## Get
 
 Get the value of an existing item in the cache.
 
 ```js
-await getItem(key)
+await get(key)
 ```
 
-### Update Item
+## Update
 
 Change the value of an existing item in the cache.
 
 ```js
-await updateItem(key, value)
+await update(key, value)
 ```
 
-### View Item
+## View
 
 Get the value of an existing item in the cache without removing any overaged items.
 
 ```js
-await viewItem(key)
+await view(key)
 ```
 
-### Delete Item
+## Purge
 
 Remove an existing item from the cache.
 
 ```js
-await deleteItem(key)
+await purge(key)
 ```
 
-### Has Item
+## Has Item
 
-Check if a specific item exists in the cache.
+Check if the cache contains a specific item.
 
 ```js
-await hasItem(key)
+await has(key)
 ```
 
-### Prune
+## Prune
 
 Remove all overaged items manually from the cache.
 
@@ -54,31 +54,39 @@ Remove all overaged items manually from the cache.
 await prune()
 ```
 
-### Purge
+## Destroy
 
 Reset the cache.
 
 ```js
-await purge()
+await destroy()
 ```
 
-### Get Items
+## Purge Many
 
-Get an array of all items from the cache.
+Remove multiple items at once from the cache.
 
 ```js
-await getItems()
+await purgeMany(keys)
 ```
 
-### Get Amount of Items
+## Get Many
 
-Get the size of the cache.
+Get multiple items at once from the cache.
+
+```js
+await getItems(keys)
+```
+
+## Get Amount of Items
+
+Get the amount of items lying in the cache.
 
 ```js
 await getAmountOfItems()
 ```
 
-### Get Items by Condition
+## Get Items by Condition
 
 Get an array of items by a condition.
 
@@ -86,12 +94,12 @@ Get an array of items by a condition.
 await getItemsByCondition(condition)
 
 // e.g.
-await getItemsByCondition(async i => {
-  i.key === 123
+await getItemsByCondition(i => {
+  i[1].startsWith('ok') // the value of the items has to start with 'ok'
 })
 ```
 
-### Purge Items by Condition
+## Purge Items by Condition
 
 Remove all items from the cache that match a certain condition.
 
@@ -99,12 +107,12 @@ Remove all items from the cache that match a certain condition.
 await purgeItemsByCondition(condition)
 
 // e.g.
-await purgeItemsByCondition(async i => {
-  i.createdAt > 600000
+await purgeItemsByCondition(i => {
+  i[2] > 600000 // the timestamp of the items has to be bigger than 600000
 })
 ```
 
-### Get Values of Items
+## Get Values of Items
 
 Get an array of all item values from the cache.
 
@@ -112,10 +120,18 @@ Get an array of all item values from the cache.
 await getValuesOfItems()
 ```
 
-### Get Keys of Items
+## Get Keys of Items
 
 Get an array of all item keys from the cache.
 
 ```js
 await getKeysOfItems()
+```
+
+## Each
+
+Similar to JavaScript's `.forEach()`. Iterate over all items and perform a certain action.
+
+```js
+await each(action) // action should be async
 ```
