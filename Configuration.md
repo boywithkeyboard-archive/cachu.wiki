@@ -7,7 +7,7 @@ Default Value: `Infinity`
 
 ```js
 new Cachu({
-  maxAge: 30
+  maxAge: 60 // a minute
 })
 ```
 
@@ -20,6 +20,6 @@ Default Value: `Infinity`
 
 ```js
 new Cachu({
-  maxAmount: 30
+  maxAmount: 100
 })
 ```
