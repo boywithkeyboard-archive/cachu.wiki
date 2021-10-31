@@ -1,6 +1,6 @@
 ### Welcome
 
-Thank you for choosing cachu. Here you'll find everything you need to get started. **We wish you a great time with cachu!** 🤗
+Thx for choosing cachu. Here you'll find everything you need to get started. <br> **We wish you a great time with cachu!** 🤗
 
 ### Overview
 
