@@ -1,9 +1,25 @@
-### Max Age
+## Max Age
 
-`Integer` (in seconds)  
-_defaults to `Infinity`_
+**`maxAge` sets the maximum age of each item in seconds.**
 
-### Max Amount
+Type: `Integer`   
+Default Value: `Infinity`
 
-`Integer`   
-_defaults to `Infinity`_
+```js
+new Cachu({
+  maxAge: 30
+})
+```
+
+## Max Amount
+
+**`maxAmount` sets the maximum amount of items.**
+
+Type: `Integer`  
+Default Value: `Infinity`
+
+```js
+new Cachu({
+  maxAmount: 30
+})
+```
