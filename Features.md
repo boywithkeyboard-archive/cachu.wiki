@@ -86,28 +86,28 @@ Get the amount of items lying in the cache.
 await getAmountOfItems()
 ```
 
-## Get Items by Condition
+## Get Many by Condition
 
 Get an array of items by a condition.
 
 ```js
-await getItemsByCondition(condition)
+await getManyByCondition(condition)
 
 // e.g.
-await getItemsByCondition(i => {
+await getManyByCondition(i => {
   i[1].startsWith('ok') // the value of the items has to start with 'ok'
 })
 ```
 
-## Purge Items by Condition
+## Purge Many by Condition
 
 Remove all items from the cache that match a certain condition.
 
 ```js
-await purgeItemsByCondition(condition)
+await purgeManyByCondition(condition)
 
 // e.g.
-await purgeItemsByCondition(i => {
+await purgeManyByCondition(i => {
   i[2] > 600000 // the timestamp of the items has to be bigger than 600000
 })
 ```
