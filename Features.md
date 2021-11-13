@@ -95,7 +95,7 @@ await getManyByCondition(condition)
 
 // e.g.
 await getManyByCondition(i => {
-  i[1].startsWith('ok') // the value of the items has to start with 'ok'
+  return (i[1].startsWith('ok')) // the value of the items has to start with 'ok'
 })
 ```
 
@@ -108,7 +108,7 @@ await purgeManyByCondition(condition)
 
 // e.g.
 await purgeManyByCondition(i => {
-  i[2] > 600000 // the timestamp of the items has to be bigger than 600000
+  return (i[2] > 600000) // the timestamp of the items has to be bigger than 600000
 })
 ```
 
