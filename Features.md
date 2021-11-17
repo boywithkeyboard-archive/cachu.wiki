@@ -94,8 +94,8 @@ Get an array of items by a condition.
 await getManyByCondition(condition)
 
 // e.g.
-await getManyByCondition(i => {
-  return (i[1].startsWith('ok')) // the value of the items has to start with 'ok'
+await cachu.getManyByCondition((key, value, age) => {
+  return (typeof value === 'number') // get all items which have a number as their value
 })
 ```
 
@@ -107,8 +107,8 @@ Remove all items from the cache that match a certain condition.
 await purgeManyByCondition(condition)
 
 // e.g.
-await purgeManyByCondition(i => {
-  return (i[2] > 600000) // the timestamp of the items has to be bigger than 600000
+await cachu.purgeManyByCondition((key, value, age) => {
+  return (typeof value === 'number') // purge all items which have a number as their value
 })
 ```
 
