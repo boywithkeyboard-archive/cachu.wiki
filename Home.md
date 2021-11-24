@@ -18,6 +18,8 @@ Thanks for choosing cachu. Here you'll find everything you need to get started. 
   - [Destroy](features#destroy)
   - [Purge Many](features#purge-many)
   - [Get Many](features#get-many)
+  - [Steal Item](features#steal)
+  - [Steal Many](features#steal-many)
   - [Get Amount of Items](features#get-amount-of-items)
   - [Get Items by Condition](features#get-items-by-condition)
   - [Purge Items by Condition](features#purge-items-by-condition)
