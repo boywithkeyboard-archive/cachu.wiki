@@ -75,7 +75,23 @@ await purgeMany(keys)
 Get multiple items at once from the cache.
 
 ```js
-await getItems(keys)
+await getMany(keys)
+```
+
+## Steal
+
+Steal a item from the cache.
+
+```js
+await steal(key)
+```
+
+## Steal Many
+
+Steal many items from the cache.
+
+```js
+await stealMany(keys)
 ```
 
 ## Get Amount of Items
