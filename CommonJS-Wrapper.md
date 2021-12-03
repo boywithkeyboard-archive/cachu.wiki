@@ -1,8 +1,8 @@
 ### Introduction
 
-cachu is since v3 a **esm-only package**, which means you can only use it Node.js packages with ESM syntax.
+cachu is since v3 a **esm-only package**, which means you can only use it Node.js packages with ES syntax.
 
-### Continue using CJS
+### Continue using CommonJS
 
 However, we still want to offer you a way to use cachu in CommonJS projects. Just install our CommonJS wrapper using your preferred package manager.
 
@@ -23,7 +23,9 @@ const cache = new Cachu()
 })
 ```
 
-### Migrate to ESM
+Our CJS wrapper also allows you to use **Node.js v14** with cachu.
+
+### Migrate to ES Modules
 
 ```js
 import Cachu from 'cachu'
